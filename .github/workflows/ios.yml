@@ -26,11 +26,19 @@ jobs:
       - name: Generate Xcode project
         run: xcodegen generate
 
-      - name: Build for iOS Simulator
+      - name: Build UIKit app for iOS Simulator
         run: |
           xcodebuild build \
             -project WeeklyMealPlanner.xcodeproj \
             -scheme WeeklyMealPlanner \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Build SwiftUI app for iOS Simulator
+        run: |
+          xcodebuild build \
+            -project WeeklyMealPlanner.xcodeproj \
+            -scheme WeeklyMealPlannerSwiftUI \
             -destination 'generic/platform=iOS Simulator' \
             CODE_SIGNING_ALLOWED=NO
 
@@ -57,7 +65,7 @@ jobs:
           echo "Using simulator: $DEVICE"
           echo "device=$DEVICE" >> "$GITHUB_OUTPUT"
 
-      - name: Run UI tests (launches the app and walks all 6 screens)
+      - name: Run UIKit UI tests (launches the app and walks all 6 screens)
         run: |
           for attempt in 1 2; do
             echo "UI test attempt $attempt"
@@ -75,37 +83,64 @@ jobs:
           echo "UI tests failed twice; giving up." >&2
           exit 1
 
+      - name: Run SwiftUI UI tests (launches the app and walks all 6 screens)
+        run: |
+          for attempt in 1 2; do
+            echo "UI test attempt $attempt"
+            rm -rf TestResultsSwiftUI.xcresult
+            if xcodebuild test \
+              -project WeeklyMealPlanner.xcodeproj \
+              -scheme WeeklyMealPlannerSwiftUI \
+              -destination "platform=iOS Simulator,name=${{ steps.sim.outputs.device }}" \
+              -resultBundlePath TestResultsSwiftUI.xcresult \
+              CODE_SIGNING_ALLOWED=NO; then
+              exit 0
+            fi
+            echo "Attempt $attempt failed (often transient simulator/runner flakiness)."
+          done
+          echo "UI tests failed twice; giving up." >&2
+          exit 1
+
       - name: Export screenshots from test results
         if: always()
-        run: python3 scripts/export_screenshots.py
+        run: |
+          python3 scripts/export_screenshots.py TestResults.xcresult UITestScreenshots
+          python3 scripts/export_screenshots.py TestResultsSwiftUI.xcresult UITestScreenshotsSwiftUI
 
       - name: Upload simulator screenshots
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: simulator-screenshots
-          path: UITestScreenshots
+          path: |
+            UITestScreenshots
+            UITestScreenshotsSwiftUI
           if-no-files-found: warn
 
-      - name: Upload raw test result bundle
+      - name: Upload raw test result bundles
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: test-result-bundle
-          path: TestResults.xcresult
+          path: |
+            TestResults.xcresult
+            TestResultsSwiftUI.xcresult
           if-no-files-found: warn
 
       - name: Commit generated Xcode project and screenshots
         if: github.event_name == 'push'
         run: |
-          mkdir -p Screenshots
+          mkdir -p Screenshots SwiftUIScreenshots
           if [ -d UITestScreenshots ] && ls UITestScreenshots/*.png >/dev/null 2>&1; then
             cp UITestScreenshots/*.png Screenshots/
+          fi
+          if [ -d UITestScreenshotsSwiftUI ] && ls UITestScreenshotsSwiftUI/*.png >/dev/null 2>&1; then
+            cp UITestScreenshotsSwiftUI/*.png SwiftUIScreenshots/
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f WeeklyMealPlanner.xcodeproj Generated Screenshots
+          git add -f WeeklyMealPlanner.xcodeproj Generated Screenshots SwiftUIScreenshots
 
           if git diff --cached --quiet; then
             echo "Generated project and screenshots are already up to date."

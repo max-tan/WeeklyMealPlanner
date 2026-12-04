@@ -1,14 +1,20 @@
+import Combine
 import Foundation
 
 /// In-memory store with hard-coded sample data (Milestone 1: no persistence yet).
-final class DataStore {
+///
+/// Conforms to `ObservableObject` so the Milestone 2 SwiftUI screens
+/// (WeeklyMealPlannerSwiftUI) can observe it directly; the UIKit screens keep
+/// reading the same properties and manually calling `reloadData()`, so this is
+/// additive and doesn't change their behavior.
+final class DataStore: ObservableObject {
 
     static let shared = DataStore()
 
     let recipes: [Recipe]
-    private(set) var plan: [PlannedMeal]
-    private(set) var favoriteIDs: [Int]
-    private(set) var shoppingItems: [ShoppingItem] = []
+    @Published private(set) var plan: [PlannedMeal]
+    @Published private(set) var favoriteIDs: [Int]
+    @Published private(set) var shoppingItems: [ShoppingItem] = []
 
     var cuisines: [String] {
         var seen: [String] = []

@@ -41,6 +41,40 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         CODE_SIGN_STYLE: Automatic
         DEVELOPMENT_TEAM: ""
+  WeeklyMealPlannerSwiftUI:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: WeeklyMealPlannerSwiftUI
+      - path: WeeklyMealPlanner/Models.swift
+      - path: WeeklyMealPlanner/DataStore.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maxwelltan.WeeklyMealPlannerSwiftUI
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Meal Planner (SwiftUI)"
+  WeeklyMealPlannerSwiftUIUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: WeeklyMealPlannerSwiftUIUITests
+    dependencies:
+      - target: WeeklyMealPlannerSwiftUI
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maxwelltan.WeeklyMealPlannerSwiftUIUITests
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
 schemes:
   WeeklyMealPlanner:
     build:
@@ -53,5 +87,18 @@ schemes:
       config: Debug
       targets:
         - WeeklyMealPlannerUITests
+    archive:
+      config: Release
+  WeeklyMealPlannerSwiftUI:
+    build:
+      targets:
+        WeeklyMealPlannerSwiftUI: all
+        WeeklyMealPlannerSwiftUIUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - WeeklyMealPlannerSwiftUIUITests
     archive:
       config: Release

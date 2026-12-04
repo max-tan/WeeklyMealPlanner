@@ -1,6 +1,7 @@
 # WeeklyMealPlanner.xcodeproj and Generated/Info.plist ARE committed, kept in
 # sync automatically by CI from project.yml (see .github/workflows/ios.yml).
 # project.yml is still the source of truth — edit it, not the project directly.
+# Screenshots/ and SwiftUIScreenshots/ are also committed by CI (see README).
 
 # Xcode
 xcuserdata/
@@ -11,6 +12,7 @@ DerivedData/
 # UI test run output (CI artifact, not committed)
 *.xcresult
 UITestScreenshots/
+UITestScreenshotsSwiftUI/
 
 # macOS
 .DS_Store
