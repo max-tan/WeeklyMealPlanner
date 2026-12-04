@@ -7,20 +7,38 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		07226E3AACC2FF1A6FC7DAA4 /* WeeklyPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF4C7063FC00FE902AE2C44 /* WeeklyPlanView.swift */; };
+		0933C076C9274AAD28790122 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5D72D4351E680538CD665BA /* RootTabView.swift */; };
+		13653A124002C1831646ACE9 /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F1F9B95926725D30E9D0D15 /* RecipeDetailView.swift */; };
 		1636A3FDD456B16E143E7D48 /* WeeklyPlanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A676631FE46B6BED5988FE5 /* WeeklyPlanViewController.swift */; };
+		2DFAC861856713192A4DD95C /* ShoppingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE7FF5AEC2E457EF0FFA0B40 /* ShoppingListView.swift */; };
+		39920836218BDF3E443B8B36 /* WeeklyMealPlannerSwiftUIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44F0E638E10ECCEC1F75E0AE /* WeeklyMealPlannerSwiftUIApp.swift */; };
 		55501A28E3740F179E094F49 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406F29988666BBC8D668DE4B /* AppDelegate.swift */; };
 		596F63601944C2CB117ED7D7 /* AddMealViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EDA905C6AADC38ABCECD8DC /* AddMealViewController.swift */; };
 		5BF853B5AD85854F39A16F1F /* FavoritesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCDF79A66E4DD79907FE64E4 /* FavoritesViewController.swift */; };
+		66A91596EDD269BBFE4EAC0C /* RecipeListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC46CA2C79598BC660FE0077 /* RecipeListView.swift */; };
+		9C63C2DB03801E9CF4EA9218 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA473D01DB31405F120D0A04 /* DataStore.swift */; };
 		A4E00218F3F81438E4654F42 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD61A9D1080B3DA80CEFEF9 /* Models.swift */; };
+		AD195E75C97959B182D56860 /* AddMealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7E764C10983ED0B9C441209 /* AddMealView.swift */; };
+		C44CAE22899CBECA78A450BB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD61A9D1080B3DA80CEFEF9 /* Models.swift */; };
 		C71F0688F5D5A7C21604242A /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA473D01DB31405F120D0A04 /* DataStore.swift */; };
 		C843CB84E380265B9BC29DA7 /* RecipeListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E7B4DBD78D914C9F55C4065 /* RecipeListViewController.swift */; };
 		D4E5B657D71E3E8DEFE170A1 /* WeeklyMealPlannerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5CC47D6A30BA77F0068F03D /* WeeklyMealPlannerUITests.swift */; };
 		F2B70FBD22AEE73576427C0A /* RecipeDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2EEAB3AE8E68B577AA084B0 /* RecipeDetailViewController.swift */; };
 		F3AB90B5421B367CDC15793C /* ShoppingListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E9CF63A748A377FB5EB291C /* ShoppingListViewController.swift */; };
+		F761E1352E11E428E8AC9A75 /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A930963531B1D021D12D0FEB /* FavoritesView.swift */; };
+		F7BD0330124310B11A4E6EC2 /* WeeklyMealPlannerSwiftUIUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39B9B16DB945F74D4AF695BF /* WeeklyMealPlannerSwiftUIUITests.swift */; };
 		FD305B03548FDC184358D9AC /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCC17740673AED64BF2481E7 /* SceneDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		29EF4D8EE0EECF7970861072 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4947631621EA8B58E8896D7E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 98084C50296C85AE7909446C;
+			remoteInfo = WeeklyMealPlannerSwiftUI;
+		};
 		C8F12A017CC91CBDCD0502A3 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 4947631621EA8B58E8896D7E /* Project object */;
@@ -31,26 +49,54 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0BF4C7063FC00FE902AE2C44 /* WeeklyPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyPlanView.swift; sourceTree = "<group>"; };
 		1E7B4DBD78D914C9F55C4065 /* RecipeListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeListViewController.swift; sourceTree = "<group>"; };
 		2A4E592F8FB38E6C95D95425 /* WeeklyMealPlanner.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WeeklyMealPlanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2E9CF63A748A377FB5EB291C /* ShoppingListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListViewController.swift; sourceTree = "<group>"; };
+		2F1F9B95926725D30E9D0D15 /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		2FC31C8D81A30F8BF82871BB /* WeeklyMealPlannerSwiftUIUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = WeeklyMealPlannerSwiftUIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		39B9B16DB945F74D4AF695BF /* WeeklyMealPlannerSwiftUIUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyMealPlannerSwiftUIUITests.swift; sourceTree = "<group>"; };
 		406F29988666BBC8D668DE4B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		44F0E638E10ECCEC1F75E0AE /* WeeklyMealPlannerSwiftUIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyMealPlannerSwiftUIApp.swift; sourceTree = "<group>"; };
 		4A676631FE46B6BED5988FE5 /* WeeklyPlanViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyPlanViewController.swift; sourceTree = "<group>"; };
 		9EDA905C6AADC38ABCECD8DC /* AddMealViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMealViewController.swift; sourceTree = "<group>"; };
+		A930963531B1D021D12D0FEB /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		AE7FF5AEC2E457EF0FFA0B40 /* ShoppingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListView.swift; sourceTree = "<group>"; };
 		B5CC47D6A30BA77F0068F03D /* WeeklyMealPlannerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyMealPlannerUITests.swift; sourceTree = "<group>"; };
+		BC46CA2C79598BC660FE0077 /* RecipeListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeListView.swift; sourceTree = "<group>"; };
 		BCC17740673AED64BF2481E7 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		BFD61A9D1080B3DA80CEFEF9 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		C2EEAB3AE8E68B577AA084B0 /* RecipeDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailViewController.swift; sourceTree = "<group>"; };
+		C7E764C10983ED0B9C441209 /* AddMealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMealView.swift; sourceTree = "<group>"; };
+		CB10819964C1F9EA3D65295C /* WeeklyMealPlannerSwiftUI.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WeeklyMealPlannerSwiftUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CF0E86DCA6F4C2FC9A12D8FC /* WeeklyMealPlannerUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = WeeklyMealPlannerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		DA473D01DB31405F120D0A04 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		E5D72D4351E680538CD665BA /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
 		FCDF79A66E4DD79907FE64E4 /* FavoritesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
+		2CF04481903218BE894C0623 /* WeeklyMealPlannerSwiftUI */ = {
+			isa = PBXGroup;
+			children = (
+				C7E764C10983ED0B9C441209 /* AddMealView.swift */,
+				A930963531B1D021D12D0FEB /* FavoritesView.swift */,
+				2F1F9B95926725D30E9D0D15 /* RecipeDetailView.swift */,
+				BC46CA2C79598BC660FE0077 /* RecipeListView.swift */,
+				E5D72D4351E680538CD665BA /* RootTabView.swift */,
+				AE7FF5AEC2E457EF0FFA0B40 /* ShoppingListView.swift */,
+				44F0E638E10ECCEC1F75E0AE /* WeeklyMealPlannerSwiftUIApp.swift */,
+				0BF4C7063FC00FE902AE2C44 /* WeeklyPlanView.swift */,
+			);
+			path = WeeklyMealPlannerSwiftUI;
+			sourceTree = "<group>";
+		};
 		405FC0CAEDF38EFDFE854B63 = {
 			isa = PBXGroup;
 			children = (
 				961C219D9F6D3AD46AAD5426 /* WeeklyMealPlanner */,
+				2CF04481903218BE894C0623 /* WeeklyMealPlannerSwiftUI */,
+				456A8097F0F5D3DE19A3030C /* WeeklyMealPlannerSwiftUIUITests */,
 				42B92103E218E4CFF241204F /* WeeklyMealPlannerUITests */,
 				F2571EE52A5CD1AD2BC4F715 /* Products */,
 			);
@@ -62,6 +108,14 @@
 				B5CC47D6A30BA77F0068F03D /* WeeklyMealPlannerUITests.swift */,
 			);
 			path = WeeklyMealPlannerUITests;
+			sourceTree = "<group>";
+		};
+		456A8097F0F5D3DE19A3030C /* WeeklyMealPlannerSwiftUIUITests */ = {
+			isa = PBXGroup;
+			children = (
+				39B9B16DB945F74D4AF695BF /* WeeklyMealPlannerSwiftUIUITests.swift */,
+			);
+			path = WeeklyMealPlannerSwiftUIUITests;
 			sourceTree = "<group>";
 		};
 		961C219D9F6D3AD46AAD5426 /* WeeklyMealPlanner */ = {
@@ -85,6 +139,8 @@
 			isa = PBXGroup;
 			children = (
 				2A4E592F8FB38E6C95D95425 /* WeeklyMealPlanner.app */,
+				CB10819964C1F9EA3D65295C /* WeeklyMealPlannerSwiftUI.app */,
+				2FC31C8D81A30F8BF82871BB /* WeeklyMealPlannerSwiftUIUITests.xctest */,
 				CF0E86DCA6F4C2FC9A12D8FC /* WeeklyMealPlannerUITests.xctest */,
 			);
 			name = Products;
@@ -93,6 +149,41 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		98084C50296C85AE7909446C /* WeeklyMealPlannerSwiftUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B2EADFE9E70E066C345751D /* Build configuration list for PBXNativeTarget "WeeklyMealPlannerSwiftUI" */;
+			buildPhases = (
+				D17C409005AF04B804233A98 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WeeklyMealPlannerSwiftUI;
+			packageProductDependencies = (
+			);
+			productName = WeeklyMealPlannerSwiftUI;
+			productReference = CB10819964C1F9EA3D65295C /* WeeklyMealPlannerSwiftUI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D8C57FCA49B38B75E6A1BCD6 /* WeeklyMealPlannerSwiftUIUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2D726A61600F5626C7A445B5 /* Build configuration list for PBXNativeTarget "WeeklyMealPlannerSwiftUIUITests" */;
+			buildPhases = (
+				1F653F4588AE2644CA4C0C2F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7A108A620EF2EB1C7A79349D /* PBXTargetDependency */,
+			);
+			name = WeeklyMealPlannerSwiftUIUITests;
+			packageProductDependencies = (
+			);
+			productName = WeeklyMealPlannerSwiftUIUITests;
+			productReference = 2FC31C8D81A30F8BF82871BB /* WeeklyMealPlannerSwiftUIUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		E71899104972DE674BEDA771 /* WeeklyMealPlanner */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 9C2CCED031ED71169C6EB26E /* Build configuration list for PBXNativeTarget "WeeklyMealPlanner" */;
@@ -135,8 +226,17 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					98084C50296C85AE7909446C = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					D8C57FCA49B38B75E6A1BCD6 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = 98084C50296C85AE7909446C;
+					};
 					E71899104972DE674BEDA771 = {
 						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
@@ -164,11 +264,21 @@
 			targets = (
 				E71899104972DE674BEDA771 /* WeeklyMealPlanner */,
 				EBCDB1D17B04F8DA95DB351D /* WeeklyMealPlannerUITests */,
+				98084C50296C85AE7909446C /* WeeklyMealPlannerSwiftUI */,
+				D8C57FCA49B38B75E6A1BCD6 /* WeeklyMealPlannerSwiftUIUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXSourcesBuildPhase section */
+		1F653F4588AE2644CA4C0C2F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7BD0330124310B11A4E6EC2 /* WeeklyMealPlannerSwiftUIUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		5D4CBBB73C25A4D245424597 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -194,9 +304,31 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D17C409005AF04B804233A98 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD195E75C97959B182D56860 /* AddMealView.swift in Sources */,
+				9C63C2DB03801E9CF4EA9218 /* DataStore.swift in Sources */,
+				F761E1352E11E428E8AC9A75 /* FavoritesView.swift in Sources */,
+				C44CAE22899CBECA78A450BB /* Models.swift in Sources */,
+				13653A124002C1831646ACE9 /* RecipeDetailView.swift in Sources */,
+				66A91596EDD269BBFE4EAC0C /* RecipeListView.swift in Sources */,
+				0933C076C9274AAD28790122 /* RootTabView.swift in Sources */,
+				2DFAC861856713192A4DD95C /* ShoppingListView.swift in Sources */,
+				39920836218BDF3E443B8B36 /* WeeklyMealPlannerSwiftUIApp.swift in Sources */,
+				07226E3AACC2FF1A6FC7DAA4 /* WeeklyPlanView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		7A108A620EF2EB1C7A79349D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 98084C50296C85AE7909446C /* WeeklyMealPlannerSwiftUI */;
+			targetProxy = 29EF4D8EE0EECF7970861072 /* PBXContainerItemProxy */;
+		};
 		B98B44FBD53F7EEAD4E2F98B /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = E71899104972DE674BEDA771 /* WeeklyMealPlanner */;
@@ -218,6 +350,29 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.maxwelltan.WeeklyMealPlanner;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		48978D0989EE14445190A8E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Meal Planner (SwiftUI)";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maxwelltan.WeeklyMealPlannerSwiftUI;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -363,6 +518,50 @@
 			};
 			name = Debug;
 		};
+		D46555962F1E1BDD169674AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Meal Planner (SwiftUI)";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maxwelltan.WeeklyMealPlannerSwiftUI;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		DE10264349E346FBB4430183 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maxwelltan.WeeklyMealPlannerSwiftUIUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WeeklyMealPlannerSwiftUI;
+			};
+			name = Debug;
+		};
 		E25B51765820AEB4738949B1 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -379,6 +578,27 @@
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E279C230C4566CB20679BEBD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maxwelltan.WeeklyMealPlannerSwiftUIUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WeeklyMealPlannerSwiftUI;
 			};
 			name = Release;
 		};
@@ -405,6 +625,24 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		2D726A61600F5626C7A445B5 /* Build configuration list for PBXNativeTarget "WeeklyMealPlannerSwiftUIUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE10264349E346FBB4430183 /* Debug */,
+				E279C230C4566CB20679BEBD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3B2EADFE9E70E066C345751D /* Build configuration list for PBXNativeTarget "WeeklyMealPlannerSwiftUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48978D0989EE14445190A8E3 /* Debug */,
+				D46555962F1E1BDD169674AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		86372ACB6D1895181D77F440 /* Build configuration list for PBXProject "WeeklyMealPlanner" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
