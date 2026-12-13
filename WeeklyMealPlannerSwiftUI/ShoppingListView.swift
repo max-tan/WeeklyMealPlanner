@@ -6,6 +6,8 @@ struct ShoppingListView: View {
     @State private var showingAddItem = false
     @State private var newItemName = ""
 
+    // Grouped into a dedicated Identifiable struct rather than a [(category:, indices:)]
+    // tuple array: ForEach(id:) over a labeled-tuple keypath isn't reliably supported by Swift.
     private var sections: [CategorySection] {
         let items = store.shoppingItems
         return IngredientCategory.allCases.compactMap { category in
@@ -35,6 +37,8 @@ struct ShoppingListView: View {
                                     .contentShape(Rectangle())
                                     .onTapGesture { store.toggleChecked(at: index) }
                             }
+                            // Deleted highest index first: removing a lower index would shift
+                            // the store's array and invalidate the remaining indices to delete.
                             .onDelete { offsets in
                                 let indicesToDelete = offsets.map { section.indices[$0] }
                                 for index in indicesToDelete.sorted(by: >) {

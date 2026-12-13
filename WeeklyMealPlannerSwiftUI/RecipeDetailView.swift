@@ -1,4 +1,6 @@
 import SwiftUI
+// Color(.secondarySystemBackground) below is a UIKit asset-catalog color; SwiftUI exposes it
+// through this import rather than its own Color API.
 import UIKit
 
 /// Detail screen: one recipe with image, ingredients, instructions and actions.

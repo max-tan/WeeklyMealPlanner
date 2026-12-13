@@ -2,12 +2,17 @@ import SwiftUI
 
 /// List screen: browse and search recipes, filter by cuisine.
 struct RecipeListView: View {
+    // @ObservedObject, not @StateObject: the view doesn't own the store's lifecycle
+    // (DataStore.shared is a singleton shared with the UIKit target), so SwiftUI should
+    // observe it rather than create/retain it.
     @ObservedObject private var store = DataStore.shared
     @State private var searchText = ""
     @State private var selectedCuisine = "All"
 
     private var cuisineOptions: [String] { ["All"] + store.cuisines }
 
+    // Cuisine filter and search text narrow the list together (AND), not independently,
+    // so picking a cuisine then searching narrows further rather than resetting the filter.
     private var filteredRecipes: [Recipe] {
         let query = searchText.trimmingCharacters(in: .whitespaces)
         return store.recipes.filter { recipe in

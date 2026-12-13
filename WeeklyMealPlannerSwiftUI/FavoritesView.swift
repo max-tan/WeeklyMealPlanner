@@ -2,6 +2,7 @@ import SwiftUI
 
 /// Saved favorite recipes. Tap for details, swipe right to plan, swipe left to remove.
 struct FavoritesView: View {
+    // Shared singleton, not view-owned state, so @ObservedObject rather than @StateObject.
     @ObservedObject private var store = DataStore.shared
 
     private var favorites: [Recipe] { store.favoriteRecipes }
@@ -25,6 +26,8 @@ struct FavoritesView: View {
                         } label: {
                             FavoriteRow(recipe: recipe)
                         }
+                        // Leading (non-destructive) and trailing (destructive) swipes are kept on
+                        // opposite edges to match the system convention users already expect.
                         .swipeActions(edge: .leading) {
                             NavigationLink {
                                 AddMealView(recipe: recipe)
